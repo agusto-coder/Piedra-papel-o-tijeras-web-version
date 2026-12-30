@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h2>
+        1. Piedra
+        2. Papel
+        3. Tijeras
+    </h2>
+
+    <form action="/iniciar_flujo" method="post">
+        <input type="number" name="eleccion" placeholder="1, 2, 3" required>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <h2>Tu elejiste: {{ resultado_usuario }}</h2>
+    <h2>Maquina eligio: {{ resultado_maquina }}</h2>
+
+    {% if ganador %}
+        {% if ganador is none %}
+            <h3>Empate!</h3>
+        {% elif ganador %}
+            <h3>Ganaste!</h3>
+        {% else %}
+            <h3>Perdiste!</h3>
+        {% endif %}
+    {% endif %}
+
+    <form action="/volver_a_menu" method="post">
+        <button type="submit">Volver a menú</button>
+    </form>
+</body>
+</html>
