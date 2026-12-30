@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="../static/css/pico.min.css">
     <title>Document</title>
 </head>
 <body>
@@ -20,14 +21,16 @@
     <h2>Maquina eligio: {{ resultado_maquina }}</h2>
 
     {% if ganador %}
-        {% if ganador is none %}
+        {% if ganador == "None" %}
             <h3>Empate!</h3>
-        {% elif ganador %}
+        {% elif ganador == "True" %}
             <h3>Ganaste!</h3>
-        {% else %}
+        {% elif ganador == "False" %}
             <h3>Perdiste!</h3>
         {% endif %}
     {% endif %}
+
+    <br>
 
     <form action="/volver_a_menu" method="post">
         <button type="submit">Volver a menú</button>

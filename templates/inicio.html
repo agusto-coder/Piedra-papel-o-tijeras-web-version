@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="../static/css/pico.min.css">
     <title>Document</title>
 </head>
 <body>
-    <h2>Partidas ganadas: {{ partidas_ganadas }}</h2>
-    <h2>Partidas perdidas: {{ partidas_perdidas }}</h2>
-    <h2>Partidas empatadas: {{ partidas_empatadas }}</h2>
+    <h2>Partidas ganadas: {{ ganadas }}</h2>
+    <h2>Partidas perdidas: {{ perdidas }}</h2>
+    <h2>Partidas empatadas: {{ empates }}</h2>
 
     <form action="/jugar_de_nuevo", method="post">
         <button>Jugar</button>
