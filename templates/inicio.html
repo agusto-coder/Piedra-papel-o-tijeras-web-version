@@ -6,9 +6,16 @@
     <title>Document</title>
 </head>
 <body>
-    <h2>Partidas ganadas: {{ ganadas }}</h2>
-    <h2>Partidas perdidas: {{ perdidas }}</h2>
-    <h2>Partidas empatadas: {{ empates }}</h2>
+    <hr>
+    <h1>Piedra, Papel o Tijeras</h1>
+    <hr>
+
+    <div id="estadisticas">
+        <h2>Estadísticas</h2>
+        <h3>Partidas ganadas: {{ ganadas }}</h3>
+        <h3>Partidas perdidas: {{ perdidas }}</h3>
+        <h3>Partidas empatadas: {{ empates }}</h3>
+    </div>
 
     <form action="/jugar_de_nuevo", method="post">
         <button>Jugar</button>

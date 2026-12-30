@@ -6,14 +6,13 @@
     <title>Document</title>
 </head>
 <body>
-    <h2>
-        1. Piedra
-        2. Papel
-        3. Tijeras
-    </h2>
-
     <form action="/iniciar_flujo" method="post">
-        <input type="number" name="eleccion" placeholder="1, 2, 3" required>
+        <select name="eleccion" required>
+            <option value="">Elige una opción</option>
+            <option value="1">Piedra</option>
+            <option value="2">Papel</option>
+            <option value="3">Tijera</option>
+        </select>
         <button type="submit">Enviar</button>
     </form>
 
